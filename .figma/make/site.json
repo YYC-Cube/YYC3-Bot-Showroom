@@ -1,0 +1,11 @@
+{
+  "title": "HAHAHAHA",
+  "description": "Explore GSBcoin, a tech-inspired crypto website with a bold red design, featuring information, pages, and tools for blockchain and digital asset users.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
