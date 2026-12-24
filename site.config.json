@@ -1,11 +1,15 @@
 {
-  "title": "HAHAHAHA",
-  "description": "Explore GSBcoin, a tech-inspired crypto website with a bold red design, featuring information, pages, and tools for blockchain and digital asset users.",
+  "title": "GSBcoin · YYC³ 数字资产展示台",
+  "description": "科技感加密资产展示网站，提供币种信息、页面浏览与品牌展示。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
